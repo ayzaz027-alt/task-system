@@ -1,0 +1,28 @@
+{
+  "name": "trello-clone-backend",
+  "version": "1.0.0",
+  "description": "Production-ready Trello clone with real-time collaboration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "setup-db": "psql -U postgres -d trello_clone -f database/schema.sql"
+  },
+  "keywords": ["trello", "kanban", "task-management", "collaboration"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.10.1",
+    "multer": "^2.0.2",
+    "nodemailer": "^7.0.11",
+    "pg": "^8.16.3",
+    "socket.io": "^4.8.1"
+  }
+}
